@@ -30,6 +30,8 @@ Yoharna Lahai Rasul is an elder member of [[Clan Rasul]]. Like all members of th
 
 # Heraldic Duties and Powers
 Legends of Yoharna appear in many cultures across [[Kaloshen]] as a bringer of great (and sometimes terrible) fate. She is frequently depicted as appearing before momentous battles, political upheavals, or cataclysmic disasters bestowing daunting quests or impossible tasks. She is often accompanied by the [[Hevlon Ibara Rasul|Herald of Disaster]] and the [[Aramia Miska Rasul|Herald of Spring]].
+
+The Herald of Heroes is also the Tabasta (Commander) of [[The Summer Company]], and has the rank of a Strategos
 # Biography
 
 ## The Orlin Civil War

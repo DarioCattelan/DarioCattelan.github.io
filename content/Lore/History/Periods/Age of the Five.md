@@ -22,7 +22,7 @@ The Age of the Five is the modern age and start of the [[Perpetual Calendar]]. T
 
 In response to the tumultuous times, the independent mercantile cities led by [[Tankedyr]] merchant princes form [[the Kaupangsborg]], a powerful alliance which does much to stabilize trade.
 
-Enlightened by divine epiphany, [[Grastus the Free]] pushes revolutionary changes for the mortal rights of the [[Orlins|Orlin]], sparking the [[The Orlin Civil War]]. The zealous tide of Grastus' ideals eventually lead his armies to sweep across the world in [[Mothers' Heresy]]. [[Mothers' Heresy]] ends with [[The Freewalk Accords]], ending [[The Halfling Diaspora]] and refounding [[Netham]].
+Enlightened by divine epiphany, [[Grastus the Free]] pushes revolutionary changes for the mortal rights of the [[Orlin]], sparking the [[The Orlin Civil War]]. The zealous tide of Grastus' ideals eventually lead his armies to sweep across the world in [[Mothers' Heresy]]. [[Mothers' Heresy]] ends with [[The Freewalk Accords]], ending [[The Halfling Diaspora]] and refounding [[Netham]].
 # Key Events
 - [[The Wæl]] occurs, destroying [[Old Netham]] and trapping [[The Nomad]] in [[the Warrens]]
 - [[The Memorum Obscura]] takes effect, ultimately erasing all definitive history before this age
@@ -34,7 +34,7 @@ Enlightened by divine epiphany, [[Grastus the Free]] pushes revolutionary change
 - 121 EF A [[Tankedyr]] merchant guild called the [[Cult of Fasting]] uses [[Spirits#Alcohol Binding|Alcohol Binding]] to force [[Spirits#Akumi (Devils)|Devils]] into pacts to produce gold and other rich resources. the practice spreads rapidly, stabilizing the economy of [[the Kaupangsborg]]
 - 157 EF A group of [[Tankedyr]] warlocks infiltrate the [[Hoshi Hall#The Backwoods|The Backwoods]] of [[Hoshi Hall]] and try to awaken [[Sonokar Chiri]]. The ritual goes wrong, and several new species of birds burst from the forest of [[Kaloshen]]
 - 184 EF [[The Orlin Civil War]] begins when [[Grastus the Free]] becomes Herald of [[Orthal The Mother]] and throws down the Orlin caste system
-- 187 EF [[Mothers' Heresy]], a conflict between the [[Orlins|Orlin]] and [[Halflings]] against the [[Elves]], [[Dwarves]], [[Tankedyr]], and [[Fey Folk]], begins as the Orlin continue their goal of world wide freedom following the civil war
+- 187 EF [[Mothers' Heresy]], a conflict between the [[Orlin]] and [[Halflings]] against the [[Elves]], [[Dwarves]], [[Tankedyr]], and [[Fey Folk]], begins as the Orlin continue their goal of world wide freedom following the civil war
 - 193 EF [[Straathûs]] is purchased from the [[Elven Republic]] by the Merchant Prince [[Jorunn Sokkoldottir]] and joins [[the Kaupangsborg]]
 - 207 EF [[Grastus the Free]] disappears after the [[Mothers' Heresy#The Battle of the Pass|Battle of the Pass]]
 - 209 EF [[Mothers' Heresy]] ends with [[The Freewalk Accords]] and the refounding of [[Netham]]

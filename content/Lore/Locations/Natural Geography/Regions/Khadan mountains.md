@@ -27,7 +27,7 @@ tags:
 > ###### Society
 > Race |  Population |
 > ---|---|
->  | [[Orlins]] |
+>  | [[Orlin]] |
 > ###### Commerce
 > &nbsp; | &nbsp; |
 > ---|---|
@@ -35,6 +35,6 @@ tags:
 
 
 # Overview
-The Khadan mountains are a series of mountains in the north east of [[Kaloshen]] directly north of [[Noitanga]]. It borders the ancestral lands of several [[Orlins|Orlin]] tribes, including the Tsagaani, Zagashi, and Zogii.
+The Khadan mountains are a series of mountains in the north east of [[Kaloshen]] directly north of [[Noitanga]]. It borders the ancestral lands of several [[Orlin]] tribes, including the Tsagaani, Zagashi, and Zogii.
 
 # History

@@ -13,7 +13,7 @@ tags:
 > #### Personal Details
 > &nbsp; |  &nbsp; |
 > ---|---|
-> Ancestry | [[Orlins\|Orlin]] (Goblin) |
+> Ancestry | [[Orlin]] (Goblin) |
 > Status | Deceased|
 > Born |  146 [[Era of the Five \| EF]] |
 > Died | 195 [[Era of the Five \| Ef]]  (49 years old) |
@@ -21,7 +21,7 @@ tags:
 > Occupation | Hunter,  [[Herald of Liberty]] |
 
 # Overview
-Ghoa Anchin Zagashi was a Goblin [[Orlins|Orlin]] of the Zagashi [[The Olon|Olon tribe]] who held the station of the [[Herald of Liberty]] during [[The Orlin Civil War]] and the beginning of [[Mothers' Heresy]]. They led the Southern Horde of the [[Three People's Army]], and defeated the [[Parvaneh Dara Rasu|Herald of Empire]] and [[Oberon The Brave]]. Ghoa was killed by [[Tankedyr]] peasants in [[Karavanskali]] shortly after the [[Mothers' Heresy#The Siege of Karavanskali|The Siege of Karavanskali]].
+Ghoa Anchin Zagashi was a Goblin [[Orlin]] of the Zagashi [[The Olon|Olon tribe]] who held the station of the [[Herald of Liberty]] during [[The Orlin Civil War]] and the beginning of [[Mothers' Heresy]]. They led the Southern Horde of the [[Three People's Army]], and defeated the [[Parvaneh Dara Rasu|Herald of Empire]] and [[Oberon The Brave]]. Ghoa was killed by [[Tankedyr]] peasants in [[Karavanskali]] shortly after the [[Mothers' Heresy#The Siege of Karavanskali|The Siege of Karavanskali]].
 
 # Biography
 

@@ -29,7 +29,7 @@ tags:
 > ---|---|
 > [[Dwarves]] | Tons  |
 > [[Halflings]] | Many |
-> [[Orlins]] | Several |
+> [[Orlin]] | Several |
 > [[Elves]] | A few |
 > ###### Commerce
 > &nbsp; | &nbsp; |

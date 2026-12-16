@@ -93,6 +93,6 @@ Fey folk are confused by the traditionalism of [[Dwarves]].
 
 Fey folk are drawn to the natural devotion and the cyclical nature of [[Elves]], but can grow bored of their endless repetition.
 
-Fey folk are fearful of [[Orlins]], remembering [[Mothers' Heresy#The Scouring|the Scouring]].
+Fey folk are fearful of [[Orlin]], remembering [[Mothers' Heresy#The Scouring|the Scouring]].
 
 Fey folk find [[Halflings]] adorable, and are willfully ignorant of their own history in regards to Halfling apartheid, for [[Titania The Muse]] bade they move their thoughts to newer delights.

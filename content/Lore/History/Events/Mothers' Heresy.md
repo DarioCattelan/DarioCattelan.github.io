@@ -24,7 +24,7 @@ tags:
 > [[Orthal The Mother]], [[Herald of Equality]], [[Herald of Liberty]] | [[Elenwe The Farmer]], [[Reith Habass Rasul\|Herald of Tides]], [[Yoharna Lahai Rasul\|Herald of Heroes]], [[Dwemeran The Collector]], [[Dwemer Falakhe Igazichumvi]], [[Titania The Muse]], [[Oberon The Brave]] |
 
 # Overview
-Mothers' Heresy was a series of overlapping wars waged by the [[Orlins]]  to enforce civil rights and liberties to the [[Halflings]] by providing them their own territory.
+Mothers' Heresy was a series of overlapping wars waged by the [[Orlin]]  to enforce civil rights and liberties to the [[Halflings]] by providing them their own territory.
 
 # Instigating Factors
 ## Edict of Axiomatic Equality

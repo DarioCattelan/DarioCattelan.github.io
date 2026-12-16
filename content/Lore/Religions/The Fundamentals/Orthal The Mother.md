@@ -5,7 +5,7 @@
 
 | Names                                                           | Axiomatics | Positive Domains | Negative Domains          |
 | --------------------------------------------------------------- | ---------- | ---------------- | ------------------------- |
-| Orthal, The Mother, the Brood Queen, She Who Joins, Oathbreaker | [[Orlins]] | Bonds, Unity     | Division, <br>Differences |
+| Orthal, The Mother, the Brood Queen, She Who Joins, Oathbreaker | [[Orlin]] | Bonds, Unity     | Division, <br>Differences |
 
 # Description
 ## Preferred Form

@@ -16,14 +16,14 @@ aliases:
 > #### Personal Details
 > &nbsp; |  &nbsp; |
 > ---|---|
-> Ancestry | [[Orlins\|Orlin]] (Orc) |
+> Ancestry | [[Orlin]] (Orc) |
 > Status | alive |
 > Born | 155 [[Era of the Five \| EF]] [[Age of the Five]]  (74 years old)|
 > Gender | Man |
 > Occupation | [[Herald of Unity]] |
 
 # Overview
-Jhagatai Shorloogi is an [[Orlins|Orlin]] statesman and current [[Herald of Unity]].
+Jhagatai Shorloogi is an [[Orlin]] statesman and current [[Herald of Unity]].
 
 > [!Local] GM Notes
 > ## Appearance

@@ -29,7 +29,7 @@ tags:
 > &nbsp; | &nbsp; |
 > ---|---|
 > Population | ~25 000 |
-> Races | Primarily [[Tankedyr]] and [[Orlins]], large population of [[Elves]], small population of [[Fey Folk]]|
+> Races | Primarily [[Tankedyr]] and [[Orlin]], large population of [[Elves]], small population of [[Fey Folk]]|
 > ###### Commerce
 > &nbsp; | &nbsp; |
 > ---|---|
@@ -93,7 +93,7 @@ Many private guilds and businesses build their halls in this district, vying for
 ## Landhaals
 Young and growing, Landhaals is the newest, and perhaps richest, of the districts of Straathûs. Many younger siblings and affluent cousins of the greater [[the Kaupangsborg|Kaupangsborg]] nobility have made their way to Straathûs and settled in this district to form a distinct class of "nouveau riche" princes, competing for power with the well entrenched [[The Captains of the Coast|Captains of the Coast]]. Reminders of the [[Elven Republic]]'s annex of this city, impressive elven style manors, built for the officers of the [[Reith Habass Rasul|Herald of Tides]], still stand in this district, many still occupied by their original owners.
 
-The Dawnhall, the meeting place of [[The Captains of the Coast]] and the major guilds, sits upon Bilge Beach to the north of the district, where [[Torsten Torstenson]]'s infamous vessel, the Damnation, ran aground. Textiles and cotton from the western farms, as well as an exotic assortment of imported goods and sea pearls, can be bought at the Merchant's Market in this district.
+The Dawnhall, the meeting place of [[The Captains of the Coast]] and the major guilds, sits upon Bilge Beach to the north of the district, where [[Torsten Torstensson]]'s infamous vessel, the Damnation, ran aground. Textiles and cotton from the western farms, as well as an exotic assortment of imported goods and sea pearls, can be bought at the Merchant's Market in this district.
 
 The Heraldic Temple of Truhuggun stands at the top of a hill in the center of the district, where monks brew wines and the ill are treated. In juxtaposition to the south stands the massive lighthouse fortress of Thunderwatch where elven warriors still train.
 > [!Local] North Torsten
@@ -102,7 +102,7 @@ The Heraldic Temple of Truhuggun stands at the top of a hill in the center of th
 > | Expansive turquoise lawns with lots of space, a mix of Tankedyr buildings and large elven manors, richly dressed people in expensive cloth, clean and well manicured streets, the burning eye of Thunderwatch | cleanest sea air of the city, humid wetness from all the attention paid to the lawns | quiet serenity, almost spiritual |
 > The veteran guards of this district are slightly more lax than South Torsten, used to a more eclectic mix, but no less capable.
 ## The Scabs
-Packed with buildings and people, the Scabs are nearly a city unto themselves. Evolving a completely unique mix of Orlin, Tankedyr, Elven, and Feyfolk architecture, the Scabs look like a collage of three nations joined together at the seams with [[Orlins#Crud|crud]]. Most of the servants, labourers, sailors, soldiers, and guards of the merchant guilds live within the Orlin hive houses of this district, crossing the many bridges of the edgefjord each morning to spread across the city.
+Packed with buildings and people, the Scabs are nearly a city unto themselves. Evolving a completely unique mix of Orlin, Tankedyr, Elven, and Feyfolk architecture, the Scabs look like a collage of three nations joined together at the seams with [[Orlin#Crud|crud]]. Most of the servants, labourers, sailors, soldiers, and guards of the merchant guilds live within the Orlin hive houses of this district, crossing the many bridges of the edgefjord each morning to spread across the city. The Orlin who live here are known as the [[Strasuuttin]] tribe in [[The Orlin Communes]], though they are so far removed from the traditional [[Orlin#Orlin Tribes|orlin tribes]] that the classification is meaningless to the citizens themselves.
 
 No major guilds build their halls in the Scabs, and as a result investment in the district infrastructure is poor. Despite this fact, the district is kept clean and maintained by the community and its temples, and locals like to say the Scabs is the poorest district in coin, but richest in heart.
 
@@ -124,13 +124,17 @@ Herders and shepherds bring their stock to Veteran's Plaza for slaughter and sal
 > The Communes Foreign Office is not for diplomatic relations, but to advance the goals of the [[The Conclavists]].
 
 # Landmarks
+
+> [!Local] DM Locations
+> 10. Kai's Home: A beautiful half-timber apartment adorned with artifacts and tapestries from the north seated over a weaver's shop. [[Keno Vestarsson]]
+
 1. **Lake Straathûs:** A dingy lagoon, polluted by the sewage and runoff of the city. [[Strahatra-Chiri]], a powerful spirit, is said to slumber within.
 2. **Fjord Edgeholm:** A beautiful fjord splitting Torsten from the Scabs, crisscrossed by the roots of the [[Gardener Trees]]
 3. **Edgeholms:** Five beautiful manor houses built into the cliffs for [[The Captains of the Coast]] by [[Fey Folk]] explorers.
 4. **Roots of the Gardener Trees:** The roots of the massive [[Gardener Trees]]. They drain the greenery from the land and make docking along the North-west of Lake Straathûs impossible
 5. **Our Lord of Silken Rest Cathedral:** A lavish, gothic cathedral that preaches damnation and charity to the wealthy of Straathus
 6. **Captain's Docks:** Private docks of the pasha and merchant princes of Straathûs. The warehouses along the docks are well guarded and filled with treasures.
-7. **Dawnhall and Bilge Beach:** The "townhall" of Straathus where the merchant princes and affluent guild masters meet to govern the city. Built from the Damnation, the once feared ship of the dread pirate [[Torsten Torstenson]].
+7. **Dawnhall and Bilge Beach:** The "townhall" of Straathus where the merchant princes and affluent guild masters meet twice a month to govern the city. Built from the Damnation, the once feared ship of the dread pirate [[Torsten Torstensson]].
 8. **Shrine to Sato-Chiri:** The Shrine to [[Sato-Chiri]], spirit of cliffs where sits Landhaals. Serves as public park and graveyard to the city's elite.
 9. **Heraldic Temple of Truhuggun:** Temple to the Herald's of [[Graedor The Merchant]]. A peaceful abbey where monks brew wine and treat the ill.
 10. **Merchant's Market:** A textiles market where the cotton fields of the west and the merchants of the Pilgrim's docks bring their goods.
@@ -156,11 +160,11 @@ Herders and shepherds bring their stock to Veteran's Plaza for slaughter and sal
 30. **Northern Market:** A bustling fish market and center of the North Torsten community. Mongers, hawkers, buskers, vendors, and criers compete in a raucous celebration of trade.
 31. **Communes Foreign Office:** A public house for Orlin kept by representatives of [[The Orlin Communes]]. Part of a fresh diplomatic approach by the Communes to foster unity between the [[axiomatic mortals]].
 32. **Veteran's Plaza:** A public plaza where husbands come bring their stock to auction. The best butcheries of the city ring the plaza.
-33. **Olon Heraldhome:** A [[Orlins#The Herald Home|heraldhome]] for [[The Olon|Olon tribals]] as well as friends and family. Houses a meaty perpetual stew.
+33. **Olon Heraldhome:** A [[Orlin#The Herald Home|heraldhome]] for [[The Olon|Olon tribals]] as well as friends and family. Houses a meaty perpetual stew.
 34. **Scars Guildhall:** Guildhall of [[The Scars]], a mighty mercenary troop often hired to defend the city in times of war.
 35. **Conqueror's Hive:** A once fearsome keep, now a vault for hire by the very rich and distrustful.
 36. **Bauyokhan Public Temple:** A large communal temple to Orthal that serves as community center and heart of the Scabs. An ancient sect of Orlin monks keep this hall with much knowledge on the tending and care of animals.
-37. **Suutin Heraldhome:** A [[Orlins#The Herald Home|heraldhome]] for [[The Suutin|Suutin tribals]] as well as friends and family. Houses a fishy perpetual stew.
+37. **Suutin Heraldhome:** A [[Orlin#The Herald Home|heraldhome]] for [[The Suutin|Suutin tribals]] as well as friends and family. Houses a fishy perpetual stew.
 38. **Lake Gurkhan:** A small natural lake at the top of the edgefjord. Named after Gurkhan, a mythical Orlin boy who nearly caught a fish of gold from this lake. Holds a fishing competition each year.
 39. **Farmsteads:** Farms and ranches. Edible crops do not grow for miles around Straathûs, instead, the farms to the west grow cotton and other textiles plants, while the ranches to the east rear livestock.
 40. **Godtsep Lake:** A collection of warm lakes in the vague shape of a pawprint, where it is said [[Graedor The Merchant]] once tread in the [[Age of the First Bloom|Age of Creation]].
@@ -171,6 +175,7 @@ Herders and shepherds bring their stock to Veteran's Plaza for slaughter and sal
 - **[[Coven of the Guilty Gardener]]:** A coven of witches dedicated to protecting the natural landscape of Straathûs. Often vilified by [[The Captains of the Coast]], but tolerated for their maintenance of the [[Gardener Trees]].
 - **The [[Pearl Keepers Guild]]:** A powerful merchant guild that runs the Hafkorn mint.
 - **The Tide Captains:** Elder elves who were once officers of the [[Tide Praetor]], willingly left behind when the Herald left the city.
+- The [[Strasuuttin]]: The Orlin natives of [[Straathûs]], classified as their own [[The Suutin|Suutin tribe]] by [[The Orlin Communes]]
 
 > [!Local] Hidden Factions
 > - **[[The Paver's Guild]]:** A guild nominally dedicated to the maintenance of civil infrastructure, actually dedicated to the secret history of Kaloshen
@@ -182,10 +187,10 @@ And possibly others...
 - The captains and crew of Torsten's armada form a coalition of captains dubbed The Captains of the Coast. The coalition has no codified system of law, relying on the honour of the sea, and a written law develops slowly over time.
 - The elven sailors captured by the pirates have their wealth stolen and merge with the native elven population. Many elves stay in the the settlement to protect the spirit of the lake and their claim to the land.
 - 241 ES: The elven heralds arrive, and denounce the treatment of the land by the pirates. The natives elves move their settlement to the other side of lake Straathus
-- 207 ES: [[Elenwe The Farmer]] convinces [[Graedor The Merchant]] to strike Straathus with a famine. All bounties of the sea pulled from the coast of Straathus becomes poisonous. The labourers of the city riot and strike against the Captains of the Coast. Orlin labourers from the encroaching [[Bauyokhan Empire]] arrive in Straathus to take up the labour of the dead and dying. Priests of Graedor arrive on mission to give comfort and witness during the famine.
+- 207 ES: [[Elenwe The Farmer]] convinces [[Graedor The Merchant]] to strike Straathus with a famine. All bounties of the sea pulled from the coast of Straathus becomes poisonous. The labourers of the city riot and strike against the Captains of the Coast. Orlin labourers from the encroaching [[Bauyokhan Empire]] arrive in Straathus to take up the labour of the dead and dying. These settlers will eventually be known as the [[Strasuuttin]]. Priests of Graedor arrive on mission to give comfort and witness during the famine.
 - 168 ES: [[Fey Folk]] explorers arrive from [[Hoshi Hall]] on a quest to replenish the ancient trees of Straathus. In return for land, they build into the cliffs of Fjord Edgeholm a series of beautiful mansions for the Captains of the Coast.
 - 132 ES: The gentry of Straathus build a wall between north and south Torstentown, further stratifying the class divide. The poorer, North Torstentown begins to swell, while the rich southern portion becomes deeply isolated.
-- 118 ES: [[Orlins|Orlin]] mercenaries turn on the Merchant Princes of [[Straathûs]], seizing the city for themselves. Orlins from across the elven realms arrive to Straathus, bringing with them worship of Orthal the Mother.
+- 118 ES: [[Orlin]] mercenaries turn on the Merchant Princes of [[Straathûs]], seizing the city for themselves. Orlins from across the elven realms arrive to Straathus, bringing with them worship of Orthal the Mother.
 - 82 ES: Elven priests and Fey druids mix traditions of magic, forming a coven of witches known as the [[Coven of the Guilty Gardener]]. The coven works to sabotage the exploitation of Straathus' natural resources, in particular, Lake Straathus and the great spirit therein. Orlin population booms as priests of Orthal encourage family values.
 - 48 ES: The artistic traditions of the Tankedyr and the Fey Folk mix in North Torsten, creating a new style of art featuring masks. An entertainment guild forms, and builds up North Torsten into a burgeoning entertainment district.
 - 6 EF: The new money of South Torsten seek fresh earth to build their family homes. No longer feeling the sense of tradition and dynasty after [[The Memorum Obscura]], they take to the craggy hills of The Rise, creating sprawling mansions at exorbitant cost.

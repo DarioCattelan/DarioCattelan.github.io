@@ -30,6 +30,7 @@ tags:
 > | | |
 > ### Motives
 > ### Means
+> ### Quirks
 
 
 # Biography

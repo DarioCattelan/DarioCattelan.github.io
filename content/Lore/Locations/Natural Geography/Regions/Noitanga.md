@@ -27,7 +27,7 @@ tags:
 > ###### Society
 > Race |  Population |
 > ---|---|
->  | [[Orlins]] |
+>  | [[Orlin]] |
 > ###### Commerce
 > &nbsp; | &nbsp; |
 > ---|---|

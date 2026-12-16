@@ -33,4 +33,4 @@ The Herald of Empire was said to govern the rise and fall of new empires, laws, 
 # Biography
 
 ## Death
-Parvaneh was killed in battle when she flew out to face the [[Three People's Army#The Southern horde|Southern Horde]] to oppose their destruction of ancient forests during [[Mothers' Heresy#The Burnings|the Burnings]]. She was met by the [[Orlins|Orlin]] [[Herald of Liberty]], [[Ghoa Anchin Zagashi]], who smote both Parvaneh and [[Oberon The Brave]] in a shocking two-on-one duel.
+Parvaneh was killed in battle when she flew out to face the [[Three People's Army#The Southern horde|Southern Horde]] to oppose their destruction of ancient forests during [[Mothers' Heresy#The Burnings|the Burnings]]. She was met by the [[Orlin]] [[Herald of Liberty]], [[Ghoa Anchin Zagashi]], who smote both Parvaneh and [[Oberon The Brave]] in a shocking two-on-one duel.

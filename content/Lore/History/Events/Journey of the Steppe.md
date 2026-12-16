@@ -13,11 +13,11 @@ tags:
 > ---|---|
 > Type | Fable |
 > Setting | [[Age of the Elders]] |
-> Tradition | [[Orlins\|Orlin]] oral tradition|
+> Tradition | [[Orlin]] oral tradition|
 
 
 # Overview
-The Journey of the Steppe is an epic fable set during the [[Age of the Elders]]. It is regarded as one of the seminal [[Orlins|Orlin]] creation myths, and is arguably the most popular tale in the [[Orlins|Orlin]] oral tradition. The myth comes directly from [[Orthal The Mother]], and was first recorded in the [[Age of Orlin]].
+The Journey of the Steppe is an epic fable set during the [[Age of the Elders]]. It is regarded as one of the seminal [[Orlin]] creation myths, and is arguably the most popular tale in the [[Orlin]] oral tradition. The myth comes directly from [[Orthal The Mother]], and was first recorded in the [[Age of Orlin]].
 
 # Synopsis
 The myth focuses on [[Aya Suutin]], an Orc woman of the [[The Suutin|Suutin tribe]] and [[Herald of Unity]]. Though she is content in her home, [[Orthal The Mother]] asks her to take on a great journey to unify [[Amissa|The Lost Continent]] with [[Kaloshen]]. To accomplish her goal, Orthal gives her [[Unbreakable Thread]] made of horse hair and an [[Immovable Piton]] of chert.

@@ -1,7 +1,6 @@
 ---
 aliases:
   - The Three-fold People
-  - Orlin
 tags:
   - ancestry
   - Orlin
@@ -40,7 +39,7 @@ Orlin have a strong connection with [[Spirits]] of animals, particularly herd an
 Occasionally, a large of noteworthy herd will manifest a [[Spirits#Zuhachi|Zuhachi]]. In such instances, the herd becomes sacred, and animals from that herd cannot be killed. It is a ranchers duty to tend to the Zuhachi, and protect the herd from poachers and predators. A Zuhachi heard is often a great boon to a rancher, as the milk from a sacred herd has magical properties, and the fertilizer produced from a Zuhachi herd can greatly increase crop yield. Due to their roles in tending to Zuhachi, ranchers hold a spiritual connotation to Orlin culture.
 
 ### The Perpetual stew
-Orlin communities will often have a form of magical, perpetual stew brewing in the community's [[Orlins#The Herald Home|Herald Home]]. This stew is unique to each community, and every four years the Orlin hold a nation wide competition judged by the three Heralds for the best perpetual stew.
+Orlin communities will often have a form of magical, perpetual stew brewing in the community's [[Orlin#The Herald Home|Herald Home]]. This stew is unique to each community, and every four years the Orlin hold a nation wide competition judged by the three Heralds for the best perpetual stew.
 
 ### Communal Temples
 Orlin religion is clearly defined and rarely requires interpretation. As a result, there is no strict religious class in Orlin society. Instead, temples to [[Orthal The Mother]] are constructed from public funds, and maintained by volunteers. Cultural events and religious ceremonies are organized by individual committees appointed by the village committee, and the honor of conducting the ceremonies are given to locals deserving recognition.
@@ -48,7 +47,7 @@ Orlin religion is clearly defined and rarely requires interpretation. As a resul
 Communal temples often contain shrines to all links of [[The Ordning]], and spirits sometimes manifest there. Community members who's house is in need of repair, or are waiting relocation to a larger home, often stay in the communal temple in the interim.
 
 #### The Herald Home
-Every Orlin community will have a kind of temple called a Herald Home, which serves as both living quarters for any local or visiting Heralds, as well as a community center. [[Orlins#The Perpetual stew|The Perpetual Stew]] of the Orlin is typically kept brewing in the Herald Home.
+Every Orlin community will have a kind of temple called a Herald Home, which serves as both living quarters for any local or visiting Heralds, as well as a community center. [[Orlin#The Perpetual stew|The Perpetual Stew]] of the Orlin is typically kept brewing in the Herald Home.
 
 ### Liberty Names
 Prior to [[Mothers' Heresy]] Orlin naming convention used three names; a given name, a tribal name, and a caste name describing their profession. Following the Heresy, many Orlin have discarded their caste names in favour of "Liberty names" exposing vocations, beliefs, or simply the ideals of the Heresy.

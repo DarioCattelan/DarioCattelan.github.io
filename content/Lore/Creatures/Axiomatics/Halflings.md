@@ -13,9 +13,9 @@ Halflings are multicultural people, having joined together in their homeland fro
 # Identity
 
 ## Homeland
-For over two centuries, [[Halflings]] have been a people with only stories of their homeland, [[Netham]]. Around 70 years ago, the [[Orlins|Orlin]] [[Heralds|Herald]] [[Grastus the Free]] lead the [[Orlins]] in a religious crusade to free any [[axiomatic mortals]] from legal oppression during [[Mothers' Heresy]]. At the close of the war the [[Dwarves]], [[Elves]], [[Fey Folk]], and most of [[the Kaupangsborg]] signed [[The Freewalk Accords]], returning a portion of their territory to the [[Halflings]].
+For over two centuries, [[Halflings]] have been a people with only stories of their homeland, [[Netham]]. Around 70 years ago, the [[Orlin]] [[Heralds|Herald]] [[Grastus the Free]] lead the [[Orlin]] in a religious crusade to free any [[axiomatic mortals]] from legal oppression during [[Mothers' Heresy]]. At the close of the war the [[Dwarves]], [[Elves]], [[Fey Folk]], and most of [[the Kaupangsborg]] signed [[The Freewalk Accords]], returning a portion of their territory to the [[Halflings]].
 
-Today, [[Netham]] lies in between the realms of the [[Orlins]], [[Dwarves]], [[Elves]], and [[the Kaupangsborg]]. The Halflings of [[Netham]] are in the process of cutting down the old growth woods to prevent [[Hoshi Hall]] from forming within its borders.
+Today, [[Netham]] lies in between the realms of the [[Orlin]], [[Dwarves]], [[Elves]], and [[the Kaupangsborg]]. The Halflings of [[Netham]] are in the process of cutting down the old growth woods to prevent [[Hoshi Hall]] from forming within its borders.
 
 Composed of what was once the middle grounds of other nations, [[Netham]] is a realm of crossroads, highways, inns, and trading posts. 
 
@@ -37,7 +37,7 @@ For the truly brave and bold, there is a legendary Walkabout, proposed initially
 	2. Speak at [[Elves#The Majilis|the Elven Senate]] (permission also not required)
 	3. Flirt with [[Titania The Muse]]
 	4. Learn [[Dark Sylvan]] from the [[Spirits]] of [[Hoshi Hall#The Backwoods|the Backwoods]]
-	5. Add an ingredient to an [[Orlins#The Perpetual stew|Orlin perpetual stew]]
+	5. Add an ingredient to an [[Orlin#The Perpetual stew|Orlin perpetual stew]]
 	6. Attend an [[Truhuggun#Asmenn|Asmenn]] in [[Goadheimr]] (the whole thing)
 	7. Learn a tale from [[The Nomad]]
 	8. Return home to [[Netham]], and live well
@@ -59,7 +59,7 @@ Every Halfling clan originally emigrated from another [[axiomatic mortals|axioma
 | Goldbrush   | [[Dwarves#Mountainhomes and Royalburrows\|The Dwarven Fiefs]] | large monuments, subterranean homes                       |
 | Humblebrand | [[the Kaupangsborg]] of the [[Tankedyr]]                      | Devil-pacts, weekly communal meals                        |
 | Bigleaf     | [[Hoshi Hall]] of the [[Fey Folk]]                            | [[Fey Folk#Revelries\|Revelries]], non-monogamy           |
-| Goodchild   | The [[Orlins\|Orlin Communes]]                                | Public houses, sacred herds                               |
+| Goodchild   | The [[Orlin\|Orlin Communes]]                                | Public houses, sacred herds                               |
 | Smallburrow | The [[Elves\|Elven Republic]]                                 | [[Elves#Alnucur\|Alnucur]], [[Elves#The Majilis\|Majili]] |
 
 
@@ -80,7 +80,7 @@ Some of the larger halfling towns were inherited as part of [[The Freewalk Accor
 | Goldbrush   | [[Dwarves#Mountainhomes and Royalburrows\|The Dwarven Fiefs]] | Goldburrow    |
 | Humblebrand | [[the Kaupangsborg]] of the [[Tankedyr]]                      | Hobbsborg     |
 | Bigleaf     | [[Hoshi Hall]] of the [[Fey Folk]]                            | Bighollow     |
-| Goodchild   | The [[Orlins\|Orlin Communes]]                                | Hereham       |
+| Goodchild   | The [[Orlin\|Orlin Communes]]                                | Hereham       |
 | Smallburrow | The [[Elves\|Elven Republic]]                                 | Riverfoot Way |
 
 ### The Free Confederacy
@@ -120,7 +120,7 @@ Halflings reach physical adulthood around the age of 18. A typical halfling can 
 # History
 Halflings have been a highly persecuted race for over 200 years following the betrayal of the other [[The Fundamentals]] by their god, [[The Nomad]]. Following the betrayal, the Halfling nation of [[Old Netham]] was invaded and destroyed by the other [[axiomatic mortals]], its territory divvied up by the other nations.
 
-70 years ago, the [[Orlins|Orlin]] [[Heralds|Herald]] [[Grastus the Free]] declared the [[Edict of Axiomatic Equality]] which prompted a crusade by the [[Orlins]] to sunder any law which treated [[axiomatic mortals]] as second class citizens. This prompted a series of wars called [[Mothers' Heresy]], which ultimately ended in [[The Freewalk Accords]], granting Halflings [[The Right of Travel]] and returning most of the lands which made up [[Old Netham]] back under the rule of the hobbit clans. 
+70 years ago, the [[Orlin]] [[Heralds|Herald]] [[Grastus the Free]] declared the [[Edict of Axiomatic Equality]] which prompted a crusade by the [[Orlin]] to sunder any law which treated [[axiomatic mortals]] as second class citizens. This prompted a series of wars called [[Mothers' Heresy]], which ultimately ended in [[The Freewalk Accords]], granting Halflings [[The Right of Travel]] and returning most of the lands which made up [[Old Netham]] back under the rule of the hobbit clans. 
 
 # Relationships
 

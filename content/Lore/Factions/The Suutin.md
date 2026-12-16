@@ -7,16 +7,17 @@ tags:
 aliases:
   - Suutin tribe
 ---
-The Suutin is the catchall name for the sedentary [[Orlins|Orlin]] tribes that populate the [[Almam Steppe]], [[Orlang]], and the [[Kusisavana]]. The Suutin have long held institutional governance over the Olon since the reign of the [[Bauyokhan Empire]] in the [[Age of Orlin]], but have slowly been losing their monopoly on power as Olon tribal members are elected to committees of [[The Orlin Communes]].
+The Suutin is the catchall name for the sedentary [[Orlin]] tribes that populate the [[Almam Steppe]], [[Orlang]], and the [[Kusisavana]]. The Suutin have long held institutional governance over the Olon since the reign of the [[Bauyokhan Empire]] in the [[Age of Orlin]], but have slowly been losing their monopoly on power as Olon tribal members are elected to committees of [[The Orlin Communes]].
 
 # Tribes of the Suutin
 
-| Tribe Name (Orlin) | Tribe Name (Common) | City            |
-| ------------------ | ------------------- | --------------- |
-| Tarvagi            | Noble Prarie Dog    | [[Nariindamju]] |
-| Zogii              | Wasp                | [[Noitonger]]   |
-| Mogbuji            | Dancing Snake       | [[Cholobataar]] |
-| Shorgooli          | Fearless Ant        | [[Dalgazaad]]   |
+| Tribe Name (Orlin) | Tribe Name (Common)                                                           | City            |
+| ------------------ | ----------------------------------------------------------------------------- | --------------- |
+| Tarvagi            | Noble Prarie Dog                                                              | [[Nariindamju]] |
+| Zogii              | Wasp                                                                          | [[Noitonger]]   |
+| Mogbuji            | Dancing Snake                                                                 | [[Cholobataar]] |
+| Shorgooli          | Fearless Ant                                                                  | [[Dalgazaad]]   |
+| [[Strasuuttin]]    | Suutin of Straathus, often called the false suutin by natives of the communes | [[Straathûs]]   |
 
 ## Extinct Tribes of the Suutin
 | Tribe Name (Orlin) | Tribe Name (Common) | Fate                                                                                  |

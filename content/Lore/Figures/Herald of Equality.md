@@ -21,7 +21,7 @@ aliases:
 > Iconography | A hobgoblin clutching a broken sceptre, previously a hobgoblin clutching a sceptre whole |
 
 # Overview
-The Herald of Equality is one of the three [[Heralds|Heraldic]] stations of [[Orthal The Mother]] and the [[Orlins|Orlin]]. Prior to the [[Edict of Axiomatic Equality]] and [[The Orlin Civil War]], the position was known as the Herald of Royalty and was traditionally associated with the crown of Khan held by the [[Ahltsuki]] tribe.
+The Herald of Equality is one of the three [[Heralds|Heraldic]] stations of [[Orthal The Mother]] and the [[Orlin]]. Prior to the [[Edict of Axiomatic Equality]] and [[The Orlin Civil War]], the position was known as the Herald of Royalty and was traditionally associated with the crown of Khan held by the [[Ahltsuki]] tribe.
 
 
 > [!Local] GM Notes

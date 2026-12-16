@@ -14,7 +14,7 @@ aliases:
 > #### Personal Details
 > &nbsp; | &nbsp; |
 > ---|---|
-> Ancestry | [[Orlins\|Orlin]] (Hobgoblin) |
+> Ancestry | [[Orlin]] (Hobgoblin) |
 > Status | Missing since 208 [[Era of the Five\|EF]] (presumed dead) |
 > Born | 168 [[Era of the Five \| EF]] [[Age of the Five]]|
 > Gender | Man (primary) |

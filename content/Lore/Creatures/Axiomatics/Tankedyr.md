@@ -85,7 +85,7 @@ Salhungr (SAHL-hoon-gur) is an instinctual hunger that possesses Tankedyr on a w
 
 Tankedyr have relatively good relationships with all [[axiomatic mortals]] due to their role as traders and merchants.
 
-That being said, some city states in [[the Kaupangsborg]] are still formally at war with [[Orlins]], having never signed [[The Freewalk Accords]], and have large populations of indentured servants.
+That being said, some city states in [[the Kaupangsborg]] are still formally at war with [[Orlin]], having never signed [[The Freewalk Accords]], and have large populations of indentured servants.
 
 ## Common misunderstandings with outsiders
 

@@ -11,7 +11,7 @@ Divine Tolls are large crater imbued with a powerful [[Arcana]], each Toll manif
 There is no agreed upon origin of the Tolls. The two major prevailing theories are the Divine Barrow Theory, and the Origin of Creation Theory.
 
 ## Origin of Creation Theory
-According [[Elves|Elven]], [[Orlins|Orlin]], and [[Fey Folk|Fey]] mythology, the Tolls are where [[The Fundamentals]] first began the creation of [[Kaloshen]].
+According [[Elves|Elven]], [[Orlin]], and [[Fey Folk|Fey]] mythology, the Tolls are where [[The Fundamentals]] first began the creation of [[Kaloshen]].
 
 ## Divine Barrow Theory
 According to [[Dwarves|Dwarf]], [[Tankedyr]] and [[Halflings|Halfling]] mythology, the Tolls are the barrows of the [[Demigods]] buried during the [[Mors Liberorum]].

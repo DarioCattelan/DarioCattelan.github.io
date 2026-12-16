@@ -16,7 +16,7 @@ tags:
 > Iconography | A Goblin riding a horse bearing a sickle |
 
 # Overview
-The Herald of Liberty is one of the three [[Heralds|Heraldic]] stations of [[Orthal The Mother]] and the [[Orlins|Orlin]]. It is the station of Goblins, and the bearer of the station is always a Goblin. The station is currently held by [[Brego Shurdarga Olontsohki]].
+The Herald of Liberty is one of the three [[Heralds|Heraldic]] stations of [[Orthal The Mother]] and the [[Orlin]]. It is the station of Goblins, and the bearer of the station is always a Goblin. The station is currently held by [[Brego Shurdarga Olontsohki]].
 
 # Heraldic Duties and Powers
 

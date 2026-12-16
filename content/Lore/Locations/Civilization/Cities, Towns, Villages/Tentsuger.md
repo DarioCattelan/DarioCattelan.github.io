@@ -22,7 +22,7 @@ tags:
 > &nbsp; | &nbsp; |
 > ---|---|
 > Population |  |
-> Races | [[Orlins]] |
+> Races | [[Orlin]] |
 > ###### Commerce
 > &nbsp; | &nbsp; |
 > ---|---|

@@ -33,4 +33,4 @@ Tauret Djoser Rasul was an elven sorcerer who founded the [[Elves#The Majilis|Ma
 ## Later Life
 
 ## Death
-Tauret was killed in 474 [[Era of the Five|ES]] defending the [[Bubasta]] senate floor from [[Orlins|Orlin]] and [[Tallmen]] invaders.
+Tauret was killed in 474 [[Era of the Five|ES]] defending the [[Bubasta]] senate floor from [[Orlin]] and [[Tallmen]] invaders.

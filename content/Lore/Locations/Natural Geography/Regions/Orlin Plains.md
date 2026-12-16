@@ -36,5 +36,5 @@ tags:
 
 # Overview
 
-The Orlin Plains is region in the middle of [[Kaloshen]]. It is a mixture of tropical savannah and temperate steppe. The Orlin Plains is the homeland of the [[Orlins]], and makes up the majority of the territory known as [[The Orlin Communes]].
+The Orlin Plains is region in the middle of [[Kaloshen]]. It is a mixture of tropical savannah and temperate steppe. The Orlin Plains is the homeland of the [[Orlin]], and makes up the majority of the territory known as [[The Orlin Communes]].
 # History

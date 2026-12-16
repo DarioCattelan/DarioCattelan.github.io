@@ -15,7 +15,7 @@ tags:
 > #### Personal Details
 > &nbsp; |  &nbsp; |
 > ---|---|
-> Ancestry | [[Orlins\|Orlin]] (Orc)|
+> Ancestry | [[Orlin]] (Orc)|
 > Status | Deceased |
 > Born | presumably [[Age of the Elders]] |
 > Died | presumable [[Age of the Elders]] |
