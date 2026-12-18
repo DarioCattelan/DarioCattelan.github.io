@@ -19,7 +19,7 @@ tags:
 > &nbsp;  | &nbsp;  |
 > -|---|
 >Founded | Unknown,  believed late [[Age of Witches]]|
->Founder | [[The Olon \| Zagashi tribal witches]] |
+>Founder | [[The Olon \| Zagashi tribal shamans]] |
 >Iconography | |
 >---
 > &nbsp;  |  &nbsp; |
@@ -29,7 +29,7 @@ tags:
 >Leader(s) | [[Samga Zagashi\|Samga One-eye]], [[Cotota Zagashi]], [[Khoji Zevue Zagashi]] |
 
 # Overview
-The Coven of the Rotted Root is a small witches coven of [[Orlin]] shamans that protect the swamp of [[Noitanga]]. Their practice primarily involved appeasing the darker [[spirits]] of rot and decay in the swamp, and to keep dormant the great spirit [[Chikara Ujimu Zobachi]]. They are known to have an agreement made with the Kingfisher, lord of the birds of [[Noitanga]].
+The Coven of the Rotted Root is a small witches coven of [[Orlin]] shamans that protect the swamp of [[Noitanga]]. Their practice primarily involves appeasing the darker [[spirits]] of rot and decay in the swamp, and to keep dormant the great spirit [[Chikara Ujimu Zobachi]]. They are known to have an agreement made with the Kingfisher, lord of the birds of [[Noitanga]].
 
 # Domains and Spirits
 - Protect the swamp of [[Noitanga]]

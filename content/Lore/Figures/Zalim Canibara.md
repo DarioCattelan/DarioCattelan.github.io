@@ -16,7 +16,7 @@ tags:
 > Status | Alive |
 > Born | 215 [[Era of the Five \| EF]] (14 years old) |
 > Gender | Man |
-> Relatives | [[Saavi Canibara]] (Great Aunt)|
+> Relatives | [[Saavi Canibara]] (Great Aunt), [[Yoharna Lahai Rasul\|Herald of Heroes]] (Guardian), [[Agnetha Cilongo]] (Guardian), [[Roya Roshanir Rasul]] (Peer) |
 > Occupation | Cadet (Sezos) ward to [[Yoharna Lahai Rasul]] |
 
 # Overview

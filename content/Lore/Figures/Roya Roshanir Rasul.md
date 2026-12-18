@@ -16,7 +16,7 @@ tags:
 > Status | Alive |
 > Born | 216 [[Era of the Five \| EF]] (age 13) |
 > Gender | Woman |
-> Relatives | [[Reith Habass Rasul]] (Grandfather) |
+> Relatives | [[Reith Habass Rasul]] (Grandfather), [[Yoharna Lahai Rasul\|Herald of Heroes]]  (Guardian), [[Agnetha Cilongo]] (Guardian), [[Zalim Canibara]] (Peer) |
 > Occupation | Cadet (Sezos) and ward of [[Yoharna Lahai Rasul]] |
 
 # Overview

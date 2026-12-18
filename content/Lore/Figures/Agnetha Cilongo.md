@@ -16,7 +16,7 @@ tags:
 > Status | Alive |
 > Born | 11 [[Era of the Five \| EF]] [[Age of the Five]] (218 years old)|
 > Gender | Dwarf |
-> Relatives |  |
+> Relations| [[Yoharna Lahai Rasul\|Herald of Heroes]] (Commander), [[Roya Roshanir Rasul]] (Ward), [[Zalim Canibara]] (Ward) |
 > Occupation | Soldier (Praetorian Mennos of [[The Summer Company]]), Lady's Valet to the [[Yoharna Lahai Rasul\|Herald of Heroes]]|
 
 # Overview
